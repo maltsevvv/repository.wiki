@@ -1,7 +1,7 @@
 [Welcome to the rnspi group!](https://t.me/rnspi)  
 <img width="157" height="157" alt="rnspi" src="https://github.com/user-attachments/assets/cd94a255-5c35-4f13-95ad-656e1e196acf" />  
 
-Components  
+# Components image
 <img width="100" title="Raspberry PI" alt="RaspberryPI" src="https://github.com/user-attachments/assets/e3f91c35-38ef-4fc9-89a4-b00495a97a8c" />
 <img width="100" title="HDMI-VGA adapter" alt="vga" src="https://github.com/user-attachments/assets/d8c6df75-925c-4f2e-a3eb-87aeac666f2c" />
 <img width="100" title="Micro HDMI-HDMI for Raspberry PI4" alt="micro-hdmi" src="https://github.com/user-attachments/assets/505cdc39-3ad1-40bc-9a7c-8b68e24435c5" />
@@ -13,9 +13,15 @@ Components
 
 ---
 1. Raspberry Pi, Можно использовать RPI 2,3,4.
-2. MCP2515 can-bus модуль.  
+2. HDMI-VGA адаптер, рекомендуется использовать, от производителя Vention (т.к они гораздо реже, оказываются некачественными.)  
+3. Для Raspberry PI4, используем переходник micro hdmi (папа) - HDMI (мама)   
+3. MCP2515 can-bus модуль.  
     - Рекомендуется использовать MCP2515 с чипом SN65HVD230, т.к он работает от 3.3v. и  GPIO на Raspberry работают от 3.3v. ✅  
     - Не рекомендуется использовать MCP2515 с чипом TJA1050, т.к он работает от 5v., а GPIO на Raspberry работают от 3.3v. ❌  
         - т.к именно canbus модули с чипом TJA1050, больше распрстранены, то и можно их модифицировать для работы с Raspberry:
             > Перепоять чип TJA1050 на SN65HVD230. Тогда плата, будет как оригинальная. Чипы по пасадочным местам одинаковые.
             > Разделить питание на плате. Отпаять ножку питания чипа MCP2515, от платы и подключить её, к 3.3v Raspberry. ❗такая схема не работает с Raspberrypi 4. Она не загружается.
+
+4. Внешняя аудио карта PCM5102a DAC. Значительно улучшает звук.  
+4. DC-DC преобразователь на базе MP1584. Уменьшае шумы (помехи, фон) при работе Raspberry.  
+5. Micro SD карта, от 16GB для записи образа и хранения данных.
