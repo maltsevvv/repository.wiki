@@ -7,3 +7,12 @@ Components
 <img width="160" title="MCP2515 and SN65HVD230. Recommended for Raspberry" alt="mcp2515sn650v" src="https://github.com/user-attachments/assets/df3620cc-c732-4533-8e93-f80877dae45d" />
 <img width="130" title="External audio card. PCM5102a" alt="pcm5102av" src="https://github.com/user-attachments/assets/6c4f74e4-3d7a-467b-8930-59cabf4a5642" />
 <img width="100" title="The DC-DC MP1584EN is a miniature step-down (buck) DC-DC converter." alt="mp1584" src="https://github.com/user-attachments/assets/2f308d8a-9e72-45f4-b564-f43051535c4f" />
+
+---
+1. Raspberry Pi, Можно использовать RPI 2,3,4.
+2. MCP2515 can-bus модуль.  
+    - Рекомендуется использовать MCP2515 с чипом SN65HVD230, т.к он работает от 3.3v. и  GPIO на Raspberry работают от 3.3v. ✅  
+    - Не рекомендуется использовать MCP2515 с чипом TJA1050, т.к он работает от 5v., а GPIO на Raspberry работают от 3.3v. ❌  
+        - т.к именно canbus модули с чипом TJA1050, больше распрстранены, то и можно их модифицировать для работы с Raspberry:
+            > Перепоять чип TJA1050 на SN65HVD230. Тогда плата, будет как оригинальная. Чипы по пасабочным местам совпадают.
+            > Разделить питание на плате. Отпаять ножку питания чипа MCP2515, от платы и подключить её, к 3.3v Raspberry. ❗такая схема не работает с Raspberrypi 4.
