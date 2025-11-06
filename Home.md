@@ -12,7 +12,12 @@
 <img width="100" title="Micro SD card 16GB" alt="sd" src="https://github.com/user-attachments/assets/f0c1ad5b-0e45-412a-9093-d7515051c7e0" />
 
 ---
-1. Raspberry Pi, Можно использовать RPI 2,3,4.
+1. Можно использовать:
+    - Raspberry Pi Zero 2W ✅
+    - Raspberry Pi 2 ✅
+    - Raspberry Pi 3 ✅
+    - Raspberry Pi 4 ✅
+    - Raspberry Pi 5 ⁉️
 2. HDMI-VGA адаптер, рекомендуется использовать, от производителя Vention (т.к они гораздо реже, оказываются некачественными.)  
 3. Для Raspberry PI4, используем переходник micro hdmi (папа) - HDMI (мама)   
 3. MCP2515 can-bus модуль.  
