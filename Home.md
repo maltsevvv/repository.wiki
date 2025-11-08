@@ -27,8 +27,8 @@
 
     - Since Canbus modules with the TJA1050 chip are more common, they can be modified to work with the Raspberry Pi:
         > 1. Resolder the TJA1050 chip to the SN65HVD230. The chips have the same footprint.  
-        > 2. Split the power supply on the Canbus board. Unsolder the MCP2515 chip's power pin (pin 18 (VCC))  from the board and connect it to the Raspberry Pi's 3.3V power supply.  
-‼️This circuit won't work with the Raspberry Pi 4, which won't boot.
+        > 2. Using the TJA1050, you can split the power supply on the Canbus board. Unsolder the MCP2515 chip's power pin (pin 18 (VCC)) from the board and connect it to the Raspberry Pi's 3.3V power supply.
+‼️This circuit will not work with the Raspberry Pi 4, which will not boot.  
 
 4. External audio card PCM5102a DAC. Significantly improves sound.  
 5. A step-down 12V to 5V DC-DC converter based on the MP1584. Reduces noise (interference, hum, and interference) when operating the Raspberry Pi.  
