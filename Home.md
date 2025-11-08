@@ -11,7 +11,7 @@
 <img width="100" title="Micro SD card 16GB" alt="sd" src="https://github.com/user-attachments/assets/f0c1ad5b-0e45-412a-9093-d7515051c7e0" />
 
 ---
-1. You can use any Raspberry Pi versions except 1, 0, 0w:
+1. You can use any Raspberry Pi versions except 1, Zero, Zero w:
     - Raspberry Pi Zero 2W ✅
     - Raspberry Pi 2 ✅
     - Raspberry Pi 3 ✅
