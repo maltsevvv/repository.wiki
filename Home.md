@@ -1,7 +1,6 @@
-[Welcome to the rnspi group!](https://t.me/rnspi)  
-<img width="157" height="157" alt="rnspi" src="https://github.com/user-attachments/assets/cd94a255-5c35-4f13-95ad-656e1e196acf" />  
-
 # Components image
+[Welcome to the rnspi group!](https://t.me/rnspi)  
+<img width="157" height="157" alt="rnspi" src="https://github.com/user-attachments/assets/cd94a255-5c35-4f13-95ad-656e1e196acf" /> 
 <img width="100" title="Raspberry PI" alt="RaspberryPI" src="https://github.com/user-attachments/assets/e3f91c35-38ef-4fc9-89a4-b00495a97a8c" />
 <img width="100" title="HDMI-VGA adapter" alt="vga" src="https://github.com/user-attachments/assets/d8c6df75-925c-4f2e-a3eb-87aeac666f2c" />
 <img width="100" title="Micro HDMI-HDMI for Raspberry PI4" alt="micro-hdmi" src="https://github.com/user-attachments/assets/505cdc39-3ad1-40bc-9a7c-8b68e24435c5" />
