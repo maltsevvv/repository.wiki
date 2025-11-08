@@ -12,21 +12,22 @@
 <img width="100" title="Micro SD card 16GB" alt="sd" src="https://github.com/user-attachments/assets/f0c1ad5b-0e45-412a-9093-d7515051c7e0" />
 
 ---
-1. Можно использовать:
+1. You can use any Raspberry Pi versions except 1, 0, 0w:
     - Raspberry Pi Zero 2W ✅
     - Raspberry Pi 2 ✅
     - Raspberry Pi 3 ✅
     - Raspberry Pi 4 ✅
     - Raspberry Pi 5 ⁉️
-2. HDMI-VGA адаптер, рекомендуется использовать, от производителя Vention (т.к они гораздо реже, оказываются некачественными.)  
-3. Для Raspberry PI4, используем переходник micro hdmi (папа) - HDMI (мама)   
+2. Recommend using an HDMI-VGA adapter from Vention (as they are much less likely to be defective). No-Name Chinese adapters, available for $2, may not display 480i.  
 3. MCP2515 can-bus модуль.  
-    - Рекомендуется использовать MCP2515 с чипом **SN65HVD230**, т.к он работает от 3.3v. и  GPIO на Raspberry работают от 3.3v. ✅  
-    - Не рекомендуется использовать MCP2515 с чипом TJA1050, т.к он работает от 5v., а GPIO на Raspberry работают от 3.3v. ❌  
-        - т.к именно canbus модули с чипом TJA1050, больше распрстранены, то и можно их модифицировать для работы с Raspberry:
-            > Перепоять чип TJA1050 на SN65HVD230. Чипы по пасадочным местам одинаковые.  
-            > Разделить питание на плате. Отпаять ножку питания чипа MCP2515 pin18(vcc), от платы и подключить её, к 3.3v Raspberry. ❗такая схема не работает с Raspberrypi 4. Она не загружается.
+    - ✅ It is recommended to use the MCP2515 with the **SN65HVD230** chip, as it operates at 3.3v. The GPIO on the Raspberry Pi operates at 3.3v.  
+    - ❌ It is not recommended to use the MCP2515 with the TJA1050 chip, since it operates from 5v, and the GPIO on the Raspberry Pi operates from 3.3v.   
+        - Since Canbus modules with the TJA1050 chip are more common, they can be modified to work with the Raspberry Pi:
+            > Resolder the TJA1050 chip to the SN65HVD230. The chips have the same footprint.  
+            > Split the power supply on the Canbus board. Unsolder the MCP2515 chip's power pin (pin 18 (VCC)) from the board and connect it to the Raspberry Pi's 3.3V power supply. ‼️This circuit won't work with the Raspberry Pi 4, which won't boot.
 
-4. Внешняя аудио карта PCM5102a DAC. Значительно улучшает звук.  
-4. DC-DC понижающий преобразователь **12v to 5v** на базе MP1584. Уменьшает шумы (помехи, фон, наводки) при работе Raspberry.  
-5. Micro SD карта, от 16GB для записи образа и хранения данных.
+4. External audio card PCM5102a DAC. Significantly improves sound.  
+5. A step-down 12V to 5V DC-DC converter based on the MP1584. Reduces noise (interference, hum, and interference) when operating the Raspberry Pi.  
+6. Micro SD card with 16GB or more capacity (Class 10 or higher) for burning OS image and storing data..
+7. For Raspberry PI 4, we use a micro HDMI (male) to HDMI (female) adapter.  
+8. For Raspberry PI Zero 2W, we use a mini HDMI (male) to HDMI (female) adapter.  
