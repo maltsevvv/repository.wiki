@@ -10,11 +10,8 @@
 <img width="100" title="Micro SD card 16GB" alt="sd" src="https://github.com/user-attachments/assets/f0c1ad5b-0e45-412a-9093-d7515051c7e0" />
 <img width="100" title="Micro HDMI-HDMI for Raspberry PI4" alt="micro-hdmi" src="https://github.com/user-attachments/assets/505cdc39-3ad1-40bc-9a7c-8b68e24435c5" />
 <img width="100" title="Mini HDMI-HDMI for Raspberry PI Zero 2W" alt="mini-hdmi" src="https://github.com/user-attachments/assets/156465d7-9920-4370-ba12-6c121d12ba83" />
-<img width="100" title="rnspi_v04_top1" alt="rnspi_v04_top1" src="https://github.com/user-attachments/assets/fd75aa3a-f09d-4ef0-b420-b85941eac839" />
-<img width="100" title="nspi_v04_bottom" alt="rnspi_v04_bottom" src="https://github.com/user-attachments/assets/281cde22-4ec7-4951-afc4-eb9cabaa505c" />
-<img width="130" title="rnspi_v04_front" alt="rnspi_v04_front" src="https://github.com/user-attachments/assets/eb91b382-2021-4899-9fdb-28b04b2097bf" />
-
 ---
+
 1. You can use any Raspberry Pi versions except 1, Zero, Zero w:
     - Raspberry Pi Zero 2W ✅
     - Raspberry Pi 2 ✅
@@ -39,4 +36,21 @@
 6. Micro SD card with 16GB or more capacity (Class 10 or higher) for burning OS image and storing data..
 7. For Raspberry PI 4, we use a micro HDMI (male) to HDMI (female) adapter.  
 8. For Raspberry PI Zero 2W, we use a mini HDMI (male) to HDMI (female) adapter.  
-9. [Connection board in Kicad](https://github.com/maltsevvv/repository/raw/refs/heads/master/image/KiCad_rnspi_v04.zip)
+9. Connection board in Kicad [Downloads](https://github.com/maltsevvv/repository/raw/refs/heads/master/image/KiCad_rnspi_v04.zip)
+	<details>
+	  <summary>rnspi_List</summary>
+	  <p><img width="100" title="rnspi_v04_top1" alt="rnspi_v04_top1" src="https://github.com/user-attachments/assets/fd75aa3a-f09d-4ef0-b420-b85941eac839" /> <img width="100" title="nspi_v04_bottom" alt="rnspi_v04_bottom" src="https://github.com/user-attachments/assets/281cde22-4ec7-4951-afc4-eb9cabaa505c" /> <img width="130" title="rnspi_v04_front" alt="rnspi_v04_front" src="https://github.com/user-attachments/assets/eb91b382-2021-4899-9fdb-28b04b2097bf" /></p>
+	  <ul>
+		<li>PinSocket_2x20_P2.54mm_Vertical 1piece</li>
+		<li>PinSocket_1x09_P2.54mm_Vertical 1piece</li>
+		<li>PinSocket_1x08_P2.54mm_Vertical 1piece</li>
+		<li>PinSocket_1x06_P2.54mm_Vertical 1piece</li>
+		<li>PinHeader_1x03_P2.54mm_Vertical 1piece</li>
+		<li>PinSocket_1x02_P2.54mm_Vertical 5piece</li>
+		<li>JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical 1piece</li>
+		<li>JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical 3piece</li>
+		<li>JST_EH_S3B-EH_1x03_P2.50mm_Horizontal 1piece</li>
+		<li>JST_EH_S2B-EH_1x02_P2.50mm_Horizontal 1piece</li>
+		<li>BarrelJack_Horizontal (dc005) 1piece</li>
+	  </ul>
+	</details>
