@@ -1,5 +1,5 @@
-# Components image
-[Welcome to the rnspi group!](https://t.me/rnspi)  
+# Components image [Welcome to the rnspi group!](https://t.me/rnspi)  
+
 <img width="157" height="157" alt="rnspi" src="https://github.com/user-attachments/assets/cd94a255-5c35-4f13-95ad-656e1e196acf" /> 
 <img width="100" title="Raspberry PI" alt="RaspberryPI" src="https://github.com/user-attachments/assets/e3f91c35-38ef-4fc9-89a4-b00495a97a8c" />
 <img width="100" title="HDMI-VGA adapter" alt="vga" src="https://github.com/user-attachments/assets/d8c6df75-925c-4f2e-a3eb-87aeac666f2c" />
@@ -9,7 +9,8 @@
 <img width="110" title="The DC-DC MP1584EN is a miniature step-down (buck) DC-DC converter." alt="mp1584" src="https://github.com/user-attachments/assets/2f308d8a-9e72-45f4-b564-f43051535c4f" />
 <img width="100" title="Micro SD card 16GB" alt="sd" src="https://github.com/user-attachments/assets/f0c1ad5b-0e45-412a-9093-d7515051c7e0" />
 <img width="100" title="Micro HDMI-HDMI for Raspberry PI4" alt="micro-hdmi" src="https://github.com/user-attachments/assets/505cdc39-3ad1-40bc-9a7c-8b68e24435c5" />
-<img width="100" title="Mini HDMI-HDMI for Raspberry PI Zero 2W" alt="mini-hdmi" src="https://github.com/user-attachments/assets/156465d7-9920-4370-ba12-6c121d12ba83" />
+<img width="100" title="Mini HDMI-HDMI for Raspberry PI Zero 2W" alt="mini-hdmi" src="https://github.com/user-attachments/assets/156465d7-9920-4370-ba12-6c121d12ba83" />  
+
 ---
 
 1. You can use any Raspberry Pi versions except 1, Zero, Zero w:
