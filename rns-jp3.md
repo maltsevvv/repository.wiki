@@ -1,9 +1,7 @@
 <img src="https://github.com/maltsevvv/repository/blob/master/image/rns/rns_jp3.png" alt="RNS JP3" width="320" title="RNS JP3">
 <img src="https://github.com/maltsevvv/repository/blob/master/image/rnsjp3.png" alt="Connect to RNS JP3" width="250" title="RNS JP3">
 
-# Components image [Welcome to the rnspi group!](https://t.me/rnspi)  
-
-<img width="157" height="157" alt="rnspi" src="https://github.com/user-attachments/assets/cd94a255-5c35-4f13-95ad-656e1e196acf" /> 
+### Components image [Welcome to the rnspi group!](https://t.me/rnspi)  
 <img width="100" title="Raspberry PI" alt="RaspberryPI" src="https://github.com/user-attachments/assets/e3f91c35-38ef-4fc9-89a4-b00495a97a8c" />
 <img width="100" title="MCP2515 and TJA1050. Not recommended without modifications" alt="mcp2515TJA1050v" src="https://github.com/user-attachments/assets/aa25383d-f711-41bf-98fa-ab750d5ee3cd" />
 <img width="110" title="MCP2515 and SN65HVD230. Recommended for Raspberry" alt="mcp2515sn650v" src="https://github.com/user-attachments/assets/df3620cc-c732-4533-8e93-f80877dae45d" />
