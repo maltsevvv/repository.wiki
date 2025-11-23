@@ -1,4 +1,4 @@
-<img src="https://github.com/maltsevvv/repository/blob/master/image/rns/rnsd.png" alt="RNSD" width="300" title="RNSD">
+<img src="https://github.com/maltsevvv/repository/blob/master/image/rns/rnsd.png" alt="RNSD" width="320" title="RNSD">
 <img src="https://github.com/maltsevvv/repository/blob/master/image/rnsd.png" alt="Connect to RNSD" width="250" title="RNSD">
 
 ### Enable:  
