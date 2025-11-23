@@ -39,6 +39,9 @@ Disassembling the RNS-JP3 radio.
 <img width="200" title="16" alt="16" src="https://github.com/user-attachments/assets/9620fb5e-4f84-4b5c-88d2-a34711bdd780" />
 <img width="200" title="17" alt="17" src="https://github.com/user-attachments/assets/56dd6fa0-a827-4caa-b018-173f2e5892bf" />
 <img width="200" title="Power for ir transmitter" alt="18" src="https://github.com/user-attachments/assets/5d7a9674-735a-4a76-ab14-e26d7ac0aa23" />
+<img width="200" title="ir led mounting" alt="rns-jp3_ir" src="https://github.com/user-attachments/assets/097d186b-269c-42d9-a425-9a71843bc883" />
+<img width="200" title="tsop connect to rpi" alt="rpi_tsop" src="https://github.com/user-attachments/assets/676888bd-d7f0-4ac0-ba01-99a87e9c5041" />
+
 </p>
 </details>
 
