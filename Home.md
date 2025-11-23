@@ -11,7 +11,7 @@
 <img width="100" title="Micro HDMI-HDMI for Raspberry PI4" alt="micro-hdmi" src="https://github.com/user-attachments/assets/505cdc39-3ad1-40bc-9a7c-8b68e24435c5" />
 <img width="100" title="Mini HDMI-HDMI for Raspberry PI Zero 2W" alt="mini-hdmi" src="https://github.com/user-attachments/assets/156465d7-9920-4370-ba12-6c121d12ba83" />
 <img width="100" title="VGA connector without soldering" alt="vga" src="https://github.com/user-attachments/assets/9d94c79c-a48a-42ca-83d3-5e84d7268994" />
-<img width="100" title="" alt="Resistor 1k ohm 1/4 watt 2piece" src="https://github.com/user-attachments/assets/c5de3ca9-63ff-4883-b2ab-2e7c04ff3d05" />
+<img width="100" title="Resistor 1k ohm 1/4 watt 2piece" alt="Resistor 1k ohm 1/4 watt" src="https://github.com/user-attachments/assets/c5de3ca9-63ff-4883-b2ab-2e7c04ff3d05" />
 
 
 ---
