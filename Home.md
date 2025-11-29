@@ -11,7 +11,7 @@
 <img width="100" title="Micro HDMI-HDMI for Raspberry PI4" alt="micro-hdmi" src="https://github.com/user-attachments/assets/505cdc39-3ad1-40bc-9a7c-8b68e24435c5" />
 <img width="100" title="Mini HDMI-HDMI for Raspberry PI Zero 2W" alt="mini-hdmi" src="https://github.com/user-attachments/assets/156465d7-9920-4370-ba12-6c121d12ba83" />
 <img width="100" title="VGA connector without soldering" alt="vga" src="https://github.com/user-attachments/assets/9d94c79c-a48a-42ca-83d3-5e84d7268994" />
-<img width="100" title="Resistor 1k ohm 1/4 watt 2piece" alt="Resistor 1k ohm 1/4 watt" src="https://github.com/user-attachments/assets/c5de3ca9-63ff-4883-b2ab-2e7c04ff3d05" />
+<img width="100" title="Resistor 1k ohm 1/4 watt 2piece" alt="Resistor 1k ohm 1/4 watt" src="https://github.com/user-attachments/assets/c27216ea-bb59-4f05-b677-0ad97594ee21" />
 
 
 ---
@@ -32,8 +32,12 @@
 
   - Since Canbus modules with the TJA1050 chip are more common, they can be modified to work with the Raspberry Pi:
       > 1. Resolder the TJA1050 chip to the SN65HVD230. The chips have the same footprint.  
+      > <img width="300" alt="replace tja1050" src="https://github.com/user-attachments/assets/1ef20efd-f145-4672-95d1-3d83bfa078fc" />
+
       > 2. Using the TJA1050, you can split the power supply on the Canbus board. Unsolder the MCP2515 chip's power pin (pin 18 (VCC)) from the board and connect it to the Raspberry Pi's 3.3V power supply.
-‼️This circuit will not work with the Raspberry Pi 4, which will not boot.  
+      > <img width="300" alt="replace_tja1050" src="https://github.com/user-attachments/assets/984a3ad9-dd08-4486-8b88-9ff6f7e490d5" />
+
+     ‼️This circuit will not work with the Raspberry Pi 4, which will not boot.  
 
 4. External audio card PCM5102a DAC. Significantly improves sound.  
 5. A step-down 12V to 5V DC-DC converter based on the MP1584. Reduces noise (interference, hum, and interference) when operating the Raspberry Pi.  
