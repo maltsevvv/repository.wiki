@@ -34,10 +34,8 @@
       > 1. Resolder the TJA1050 chip to the SN65HVD230. The chips have the same footprint.  
       > <img width="300" alt="replace tja1050" src="https://github.com/user-attachments/assets/1ef20efd-f145-4672-95d1-3d83bfa078fc" />
 
-      > 2. Using the TJA1050, you can split the power supply on the Canbus board. Unsolder the MCP2515 chip's power pin (pin 18 (VCC)) from the board and connect it to the Raspberry Pi's 3.3V power supply.
+      > 2. Using the TJA1050, you can split the power supply on the Canbus board. Unsolder the MCP2515 chip's power pin (pin 18 (VCC)) from the board and connect it to the Raspberry Pi's 3.3V power supply. ‼️This circuit will not work with the Raspberry Pi 4, which will not boot. 
       > <img width="300" alt="replace_tja1050" src="https://github.com/user-attachments/assets/984a3ad9-dd08-4486-8b88-9ff6f7e490d5" />
-
-         ‼️This circuit will not work with the Raspberry Pi 4, which will not boot.  
 
 4. External audio card PCM5102a DAC. Significantly improves sound.  
    <img width="200" alt="pcm5102_resould" src="https://github.com/user-attachments/assets/6d3014fa-f018-4e4c-a42e-7c87b09adf8b" />
